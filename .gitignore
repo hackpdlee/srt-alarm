@@ -1,0 +1,7 @@
+telegram_bot.csv
+ktx_secrets.json
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+SRT.ipynb
+SRT-Copy*.ipynb
